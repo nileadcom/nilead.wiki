@@ -5,3 +5,6 @@
 [website management services](http://nilead.com/website-management-services)
 [website marketing seo services](http://nilead.com/website-marketing-seo-services)
 [website development services](http://nilead.com/website-development-services)
+Facebook: [https://www.facebook.com/nileadcom](https://www.facebook.com/nileadcom)
+Twitter: [https://twitter.com/nileadcom](https://twitter.com/nileadcom)
+G+: [https://plus.google.com/+Nileadcom](https://plus.google.com/+Nileadcom)
