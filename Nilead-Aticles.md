@@ -1,0 +1,1 @@
+Share resource, tip, trick web design for all
