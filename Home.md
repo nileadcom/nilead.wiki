@@ -1,3 +1,6 @@
+![](https://c1.staticflickr.com/4/3855/33525085336_dcb9867ab2.jpg)
+***
+
 Nilead Informatics Services Company Limited is an organization in the custom computer programming services industry located in Ho Chi Minh, Vietnam. Nilead provides website design services include development, and management packages using our powerful management & design platform
 
 + WE CREATE ASSETS AND OPPORTUNITIES
