@@ -1,1 +1,0 @@
-Effective brand's visual identity helps you to communicate your vision, your brand's personality, your image to your customers.
