@@ -1,3 +1,2 @@
-* [web services](https://nilead.com) | [web design services](https://nilead.com/website-design-services) | [custom web design](https://nilead.com/website-design-services) | [web management services](https://nilead.com/website-management-services) | [web hosting services](https://nilead.com/website-hosting-services)
 * [Nilead on Facebook](https://www.facebook.com/nileadcom) | [Nilead on Twitter](https://twitter.com/nileadcom) | [Nilead on G+](https://plus.google.com/+nileadcom)
 * [Nilead blogspot](https://nileadecommerce.blogspot.com) | [Nilead wordpress](https://nileadecommerce.wordpress.com) | [Nilead quora](https://nilead.quora.com)
