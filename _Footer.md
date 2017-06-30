@@ -1,2 +1,2 @@
-* [Nilead on Facebook](https://www.facebook.com/nileadcom) | [Nilead on Twitter](https://twitter.com/nileadcom) | [Nilead on G+](https://plus.google.com/+nileadcom)
-* [Nilead blogspot](https://nileadecommerce.blogspot.com) | [Nilead wordpress](https://nileadecommerce.wordpress.com) | [Nilead quora](https://nilead.quora.com)
+* [Nilead on Facebook](https://www.facebook.com/nileadcom) - [Nilead on Twitter](https://twitter.com/nileadcom) - [Nilead on G+](https://plus.google.com/+nileadcom)
+* [Nilead blogspot](https://nileadecommerce.blogspot.com) - [Nilead wordpress](https://nileadecommerce.wordpress.com) - [Nilead quora](https://nilead.quora.com)
